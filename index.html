@@ -125,7 +125,7 @@
     <div class="header">
         <div class="app-name">📞 CallLens</div>
         <div class="subtitle">Privacy Policy</div>
-        <div class="last-updated">Last updated: May 2026</div>
+        <div class="last-updated">Last updated: June 2026</div>
     </div>
 
     <div class="highlight-box">
@@ -163,12 +163,42 @@
         <tr>
             <td><strong>READ_CONTACTS</strong></td>
             <td>Contact names and photos</td>
-            <td>To display contact names and profile pictures alongside call records</td>
+            <td>To display contact names and profile pictures alongside call records and in the dialer favourites</td>
         </tr>
         <tr>
             <td><strong>CALL_PHONE</strong></td>
             <td>Ability to initiate calls</td>
-            <td>To allow direct calling from within the app</td>
+            <td>To allow direct calling from within the app and from the home screen widget</td>
+        </tr>
+        <tr>
+            <td><strong>READ_PHONE_STATE</strong></td>
+            <td>Phone call state</td>
+            <td>To detect when a call starts and ends in order to display post-call summaries when CallLens is set as the default dialer</td>
+        </tr>
+        <tr>
+            <td><strong>MANAGE_OWN_CALLS</strong></td>
+            <td>Call management</td>
+            <td>Required by Android to register CallLens as a default dialer application via the system RoleManager</td>
+        </tr>
+        <tr>
+            <td><strong>POST_NOTIFICATIONS</strong></td>
+            <td>Send notifications</td>
+            <td>To send call reminder notifications and daily call report summaries</td>
+        </tr>
+        <tr>
+            <td><strong>RECEIVE_BOOT_COMPLETED</strong></td>
+            <td>Device restart event</td>
+            <td>To reschedule call reminder notifications after the device restarts so reminders continue working</td>
+        </tr>
+        <tr>
+            <td><strong>SCHEDULE_EXACT_ALARM</strong></td>
+            <td>Alarm scheduling</td>
+            <td>To deliver call reminder notifications at the exact time set by the user</td>
+        </tr>
+        <tr>
+            <td><strong>VIBRATE</strong></td>
+            <td>Device vibration</td>
+            <td>To provide haptic feedback when tapping keys on the dialer keypad</td>
         </tr>
         <tr>
             <td><strong>INTERNET</strong></td>
@@ -188,11 +218,63 @@
         <li>Displaying your call history and statistics within the app</li>
         <li>Showing contact names and photos alongside call records</li>
         <li>Calculating call analytics such as most called contacts and call duration stats</li>
-        <li>Enabling direct calling functionality from within the app</li>
+        <li>Enabling direct calling functionality from within the app and home screen widget</li>
+        <li>Displaying post-call summaries when CallLens is set as the default dialer</li>
+        <li>Sending daily call report notifications and personal call reminders you set up</li>
+        <li>Rescheduling your reminders after device restarts so they continue working</li>
+        <li>Showing your favourite contacts in the home screen widget for one-tap calling</li>
         <li>Displaying non-personalized advertisements via Google AdMob</li>
     </ul>
 
-    <h2>4. Data Storage <span class="badge">On-Device Only</span></h2>
+    <h2>5. Default Dialer Functionality</h2>
+    <p>
+        CallLens offers an optional feature to be set as your device's default dialer
+        application. This is entirely optional — CallLens works fully without being
+        set as the default dialer.
+    </p>
+    <p>
+        When you choose to set CallLens as your default dialer:
+    </p>
+    <ul>
+        <li>CallLens can display a post-call summary after each call ends</li>
+        <li>Call duration is measured from the moment the call is answered, not when it rings</li>
+        <li>CallLens works alongside other apps like Truecaller — Truecaller caller ID
+            continues to function normally</li>
+        <li>You can revert to your previous default dialer at any time via
+            Settings → Apps → Default Apps → Phone app</li>
+    </ul>
+    <div class="highlight-box">
+        <p>📌 No call audio, call content, or conversation data is ever accessed, recorded, or stored by CallLens.</p>
+    </div>
+
+    <h2>6. Home Screen Widget</h2>
+    <p>
+        CallLens provides optional home screen widgets that display your favourite contacts
+        for quick one-tap calling. The widget reads your saved favourites from your device's
+        local storage only. No data is transmitted externally. The widget refreshes
+        automatically when you update your favourites inside the app.
+    </p>
+
+    <h2>7. Notifications and Reminders</h2>
+    <p>
+        CallLens can send you optional notifications including:
+    </p>
+    <ul>
+        <li><strong>Call reminders</strong> — reminders you personally set up to call
+            specific contacts at times you choose</li>
+        <li><strong>Daily call reports</strong> — a summary of your day's call activity
+            sent once per evening</li>
+        <li><strong>Weekly summaries</strong> — a weekly overview of your calling patterns
+            sent on Monday mornings</li>
+    </ul>
+    <p>
+        All notifications are generated entirely from data already on your device.
+        No data is sent to any server to generate these notifications. You can disable
+        notifications at any time via Settings → Apps → CallLens → Notifications or
+        within the CallLens Settings screen.
+    </p>
+
+    <h2>8. Data Storage <span class="badge">On-Device Only</span></h2>
     <p>
         CallLens does <strong>not</strong> store any of your call log data, contact information,
         or personal information on any external server. All processing happens entirely on
@@ -203,7 +285,7 @@
         When you uninstall CallLens, no residual data remains on any external system.
     </p>
 
-    <h2>5. Third Party Services — Google AdMob</h2>
+    <h2>9. Third Party Services — Google AdMob</h2>
     <p>
         CallLens uses Google AdMob to display advertisements. AdMob may collect and use
         certain information to serve ads. This is governed by Google's own Privacy Policy.
@@ -219,7 +301,7 @@
         <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
     </p>
 
-    <h2>6. Data Sharing</h2>
+    <h2>10. Data Sharing</h2>
     <p>
         We do <strong>not</strong> sell, trade, rent, or share your personal information
         with any third parties, except as described in Section 5 regarding Google AdMob's
@@ -233,14 +315,14 @@
         <li>Any personally identifiable information</li>
     </ul>
 
-    <h2>7. Children's Privacy</h2>
+    <h2>11. Children's Privacy</h2>
     <p>
         CallLens is not directed at children under the age of 13. We do not knowingly
         collect personal information from children. If you are a parent or guardian and
         believe your child has used this app, please contact us.
     </p>
 
-    <h2>8. Security</h2>
+    <h2>12. Security</h2>
     <p>
         We take security seriously. CallLens implements the following security measures:
     </p>
@@ -251,15 +333,18 @@
         <li>Runtime permission checks before accessing sensitive data</li>
     </ul>
 
-    <h2>9. Your Rights and Choices</h2>
+    <h2>13. Your Rights and Choices</h2>
     <p>You have full control over CallLens's access to your data:</p>
     <ul>
         <li><strong>Revoke permissions</strong> — Go to Settings → Apps → CallLens → Permissions</li>
+        <li><strong>Disable notifications</strong> — Go to Settings → Apps → CallLens → Notifications or inside CallLens Settings screen</li>
+        <li><strong>Remove default dialer</strong> — Go to Settings → Apps → Default Apps → Phone app and select a different app</li>
+        <li><strong>Remove widget</strong> — Long press the widget on your home screen and drag to Remove</li>
         <li><strong>Uninstall</strong> — Removes all app data from your device completely</li>
         <li><strong>Opt out of ads</strong> — Settings → Google → Ads → Opt out of ad personalization</li>
     </ul>
 
-    <h2>10. Changes to This Policy</h2>
+    <h2>14. Changes to This Policy</h2>
     <p>
         We may update this Privacy Policy from time to time. Any changes will be reflected
         with an updated date at the top of this page. We encourage you to review this
@@ -267,7 +352,7 @@
         of the updated policy.
     </p>
 
-    <h2>11. Contact Us</h2>
+    <h2>15. Contact Us</h2>
     <p>If you have any questions about this Privacy Policy, please contact us:</p>
     <div class="contact-box">
         <p><strong>App:</strong> CallLens</p>
@@ -277,7 +362,7 @@
 
     <div class="footer">
         <p>© 2026 CallLens. All rights reserved.</p>
-        <p style="margin-top: 8px;">This privacy policy was last updated on May 2026.</p>
+        <p style="margin-top: 8px;">This privacy policy was last updated on June 2026.</p>
     </div>
 
 </div>
